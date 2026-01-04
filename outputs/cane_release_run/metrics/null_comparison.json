@@ -1,0 +1,1236 @@
+{
+  "null_comparison": [
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.75,
+          "std_delta": 1.299038105676658,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.002094653037345795,
+          "std_delta": 0.0007059497864211622,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.016209842803754676,
+          "std_delta": 0.016227692385015008,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.1431800096800786,
+          "std_delta": 0.07481925201596643,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 1.2134610274583593,
+          "std_delta": 1.1729646386703119,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0003305670560873608,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": -0.002205372628714914,
+          "std_delta": 0.008670265969322351,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0013594934891357977,
+          "std_delta": 0.0044505334250076935,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0017729806247682722,
+          "std_delta": 0.0034765269600813527,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0034945869593387413,
+          "std_delta": 0.002096017517157873,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.0009235599433987385,
+          "std_delta": 0.001386838279529471,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.20103728656675246,
+          "std_delta": 0.18449349455741895,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.03318313243169424,
+          "std_delta": 0.04909516398615775,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -2.2946696174308556e-06,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0013908677660680012,
+          "std_delta": 0.00186065530524098,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0018029107384886153,
+          "std_delta": 0.0007884649054553638,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.00040511723226018675,
+          "std_delta": 0.0020512486219565885,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "smoothness",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.25,
+          "std_delta": 0.4330127018922193,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 1.0,
+          "std_delta": 1.224744871391589,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "smoothness",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0026647005248830458,
+          "std_delta": 0.0037677040082566816,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.013700900573392877,
+          "std_delta": 0.01338681928703082,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "smoothness",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.2000713396461431,
+          "std_delta": 0.4247281514297832,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.6618397189108073,
+          "std_delta": 0.7919381178946229,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "smoothness",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.00015468008773322772,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "smoothness",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0001205499455169852,
+          "std_delta": 0.0022288714905824344,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0004138455518648554,
+          "std_delta": 0.003908069759942164,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0004121298525858845,
+          "std_delta": 0.0029551385375052013,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 1.25,
+          "std_delta": 1.6393596310755,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -2.793088928740306e-05,
+          "std_delta": 0.003009913624503093,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.016522605586289818,
+          "std_delta": 0.014908174043448852,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.09723365827558395,
+          "std_delta": 0.2584829753347662,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 1.4049796102721952,
+          "std_delta": 1.4701585896221323,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.00034600826885577973,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0004651470625278223,
+          "std_delta": 0.0024988189774020793,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.004209084944134269,
+          "std_delta": 0.0019548609479595274,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.0010298761133350973,
+          "std_delta": 0.0027155898486270653,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+smoothness",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 2.75,
+          "std_delta": 2.165063509461097,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+smoothness",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.000617398961809873,
+          "std_delta": 0.002005114074419381,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.030739142329185537,
+          "std_delta": 0.022289908128455913,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+smoothness",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.026796411714411272,
+          "std_delta": 0.07571575004055547,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 2.081571670242208,
+          "std_delta": 1.7451168143721751,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+smoothness",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0003347866763216967,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+smoothness",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": -0.0008246148044269291,
+          "std_delta": 0.0006455419378577686,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0021882570853177553,
+          "std_delta": 0.0020504596561138075,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.00367238826066444,
+          "std_delta": 0.004651090641515621,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1+smoothness",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.75,
+          "std_delta": 0.82915619758885,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1+smoothness",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0022347161754283362,
+          "std_delta": 0.001430658117605851,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.014005329694938395,
+          "std_delta": 0.011759303493914342,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1+smoothness",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.05631340339068969,
+          "std_delta": 0.19571126830185984,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 1.5856013569824796,
+          "std_delta": 1.3500273589605307,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1+smoothness",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -2.8819772716071057e-05,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "l1+smoothness",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": -0.0019842301062909934,
+          "std_delta": 0.001350284899513222,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.002888728104359972,
+          "std_delta": 0.0026876971443723086,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0006548241449746556,
+          "std_delta": 0.002202885283721112,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1+smoothness",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.25,
+          "std_delta": 0.4330127018922193,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 2.25,
+          "std_delta": 1.920286436967152,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1+smoothness",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.004721192744764735,
+          "std_delta": 0.002866147115880159,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.023766504879281336,
+          "std_delta": 0.021213521672633875,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1+smoothness",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.17419562833912416,
+          "std_delta": 0.11689770047976517,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 1.7890088508142157,
+          "std_delta": 1.8523907925969765,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1+smoothness",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0001855847426288637,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "vector",
+      "constraint_set": "hierarchy+l1+smoothness",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0011269610082784952,
+          "std_delta": 0.0011979438673576034,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0012820605941665543,
+          "std_delta": 0.0025129663259305214,
+          "n_observations": 4
+        },
+        "N3": {
+          "mean_delta": -0.003686047416896144,
+          "std_delta": 0.0021208023772188254,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.25,
+          "std_delta": 0.4330127018922193,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 1.25,
+          "std_delta": 1.0897247358851685,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.006148548409188298,
+          "std_delta": 0.004392592239234308,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.023702026025811423,
+          "std_delta": 0.006745946256700711,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 1.0561243341032056,
+          "std_delta": 1.30970750952859,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 1.9615421247357396,
+          "std_delta": 1.3564655962192538,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.00020345379315922507,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.0014587975064048742,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": -0.0011363013811217446,
+          "std_delta": 0.0016369631940634202,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0018643288276322736,
+          "std_delta": 0.001305270431872597,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.005474868818415187,
+          "std_delta": 0.006044515745796418,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1",
+      "metric_name": "rank_proxy",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.001207076287883968,
+          "std_delta": 0.0019166368403048686,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.015379419103525471,
+          "std_delta": 0.004135187544296136,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1",
+      "metric_name": "condition_number",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.5984643033729604,
+          "std_delta": 1.297926918996768,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 4.74967034070926,
+          "std_delta": 1.8170558134888635,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "lowrank",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 0.5,
+          "std_delta": 0.5,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "lowrank",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.002510391959663072,
+          "std_delta": 0.0003804637966793999,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.0226876539783685,
+          "std_delta": 0.0031506018484257813,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "lowrank",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.10803558911851852,
+          "std_delta": 0.04439910107206894,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 1.1185328669533625,
+          "std_delta": 0.3851937951259217,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "lowrank",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.0007731142593276896,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 0.001486148670314602,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "lowrank",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": -0.0006427226812606573,
+          "std_delta": 0.005017502294778464,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0022731288328190144,
+          "std_delta": 0.003322293658766911,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.0047883155541373935,
+          "std_delta": 0.0007377763864767035,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "lowrank",
+      "metric_name": "rank_proxy",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.002563010373136221,
+          "std_delta": 0.0014652856291332635,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 0.005066204754730741,
+          "std_delta": 0.0015062187414392704,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "lowrank",
+      "metric_name": "condition_number",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 1.937220308308408,
+          "std_delta": 0.48117266762224437,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 24.773436858123755,
+          "std_delta": 15.101609352077423,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1+lowrank",
+      "metric_name": "n90",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.25,
+          "std_delta": 0.4330127018922193,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 0.75,
+          "std_delta": 0.4330127018922193,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1+lowrank",
+      "metric_name": "pca_auc",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0017654025097555703,
+          "std_delta": 0.0018540148379388227,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.015969043174791114,
+          "std_delta": 0.011055623775462703,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1+lowrank",
+      "metric_name": "intrinsic_dim",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.018557274588048234,
+          "std_delta": 0.2827629083479484,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 0.79805636632832,
+          "std_delta": 1.3107501261697478,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1+lowrank",
+      "metric_name": "gini",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -7.532455906988922e-05,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 0.0005102471327931291,
+          "std_delta": 0.0,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1+lowrank",
+      "metric_name": "silhouette",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": -0.0005844333645111076,
+          "std_delta": 0.0018021843060451845,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 0.001050001501042546,
+          "std_delta": 0.001410820661052688,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.011454467430460222,
+          "std_delta": 0.007063980147507807,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1+lowrank",
+      "metric_name": "rank_proxy",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": -0.0015392510294940376,
+          "std_delta": 0.0014278798988054625,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": -0.010664631523348955,
+          "std_delta": 0.0061282045444158596,
+          "n_observations": 4
+        }
+      }
+    },
+    {
+      "family": "matrix",
+      "constraint_set": "l1+lowrank",
+      "metric_name": "condition_number",
+      "effects_by_null": {
+        "N0": {
+          "mean_delta": 0.0,
+          "std_delta": 0.0,
+          "n_observations": 4
+        },
+        "N1": {
+          "mean_delta": 11.335910964239025,
+          "std_delta": 17.772809417947656,
+          "n_observations": 4
+        },
+        "N2": {
+          "mean_delta": 14.777261386482717,
+          "std_delta": 20.566596113554002,
+          "n_observations": 4
+        }
+      }
+    }
+  ]
+}

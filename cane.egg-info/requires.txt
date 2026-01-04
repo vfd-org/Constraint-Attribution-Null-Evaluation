@@ -1,0 +1,15 @@
+numpy>=1.20.0
+scipy>=1.7.0
+matplotlib>=3.4.0
+pyyaml>=5.4.0
+scikit-learn>=1.0.0
+
+[cise]
+cise@ git+https://github.com/vfd-org/constraint-induced-structure.git
+
+[dev]
+pytest>=7.0.0
+pytest-cov>=3.0.0
+black>=22.0.0
+isort>=5.10.0
+mypy>=0.950

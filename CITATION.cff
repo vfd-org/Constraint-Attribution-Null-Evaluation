@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Constraint Attribution & Null Evaluation (CANE)"
+message: "If you use this software, please cite it as below."
+type: software
+version: 1.0.2
+date-released: 2026-01-04
+authors:
+  - family-names: Smart
+    given-names: Lee
+    email: contact@vibrationalfielddynamics.org
+    affiliation: VibrationalFieldDynamicsInstitute
+repository-code: https://github.com/vfd-org/Constraint-Attribution-Null-Evaluation
+url: https://github.com/vfd-org/Constraint-Attribution-Null-Evaluation
+license: MIT
+keywords:
+  - constraints
+  - ablation
+  - null-hypothesis
+  - effect-size
+  - attribution
+  - analysis
+abstract: >-
+  CANE (Constraint Attribution & Null Evaluation) is a software artifact
+  that runs constraint ablations and null hierarchy analysis to determine
+  which constraints drive which structural effects, and which effects
+  survive null controls. It computes effect sizes, pairwise synergy, and
+  generates reproducible, publication-ready outputs.
+contact:
+  - email: contact@vibrationalfielddynamics.org
+    name: Lee Smart

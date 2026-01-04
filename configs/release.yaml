@@ -1,0 +1,54 @@
+# CANE Release Configuration
+# Curated settings for fast, reproducible runs (<3 min CPU)
+
+# Reproducibility
+seed: 1337
+
+# Sample size (tuned for <3 min CPU)
+n_samples: 2000
+
+# Parameter dimensions (matching CISE defaults)
+vector_dim: 32
+matrix_dim: 6
+
+# Baseline distributions (single for release)
+baseline_dists:
+  - gaussian
+
+# Beta sweep (constraint strength)
+betas:
+  - 0.0
+  - 0.25
+  - 0.5
+  - 1.0
+
+# Null models
+vector_nulls:
+  - N0  # Baseline (no matching)
+  - N1  # Norm-matched
+  - N3  # Permutation
+
+matrix_nulls:
+  - N0  # Baseline
+  - N1  # Norm-matched
+  - N2  # Spectrum-matched
+
+# Constraints to test
+vector_constraints:
+  - smoothness
+  - l1
+  - hierarchy
+
+matrix_constraints:
+  - lowrank
+  - l1
+
+# Output directory
+out_dir: outputs/cane_release_run
+
+# Analysis settings
+min_ess_threshold: 100.0
+norm_bins: 20
+rank_threshold_factor: 0.01
+cluster_k_min: 2
+cluster_k_max: 6
